@@ -1,4 +1,38 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">CircleToSearch</string>
+    <string name="settings">Setări</string>
+    <string name="general">General</string>
+    <string name="back">Înapoi</string>
+    <string name="close">Închide</string>
+    <string name="cancel">Anulează</string>
+    <string name="grant">Acordă</string>
+    <string name="dismiss">Ignoră</string>
+    <string name="reset">Resetare</string>
+    <string name="save">Salvează</string>
+    <string name="copy">Copiază</string>
+    <string name="share">Partajează</string>
+    <string name="search">Căutare</string>
+    <string name="delete">Şterge</string>
+    <string name="pin">Fixează</string>
+    <string name="label_selected">Selectat</string>
+    <string name="cd_dismiss">Respinge</string>
+    <string name="cd_selected">Selectat</string>
+    <string name="cd_reset">Resetare</string>
+    <string name="btn_close">Închide</string>
+    <string name="btn_cancel">Anulează</string>
+    <string name="btn_grant">Acordă</string>
+    <string name="qr_action_copy">Copiază</string>
+    <string name="qr_vcard_fallback_name">Contact</string>
+    <string name="status_on">PORNIT</string>
+    <string name="status_off">OPRIT</string>
+    <string name="unknown_app">Aplicație necunoscută</string>
+    <string name="header_title">Cerc pentru căutare</string>
+    <string name="toast_getting_started">Configurează permisiunile, apoi alege factorii declanșatori ai lansării.</string>
+    <string name="subtitle_main">Caută imediat orice pe ecran.</string>
+    <string name="label_required">OBLIGATORIU:</string>
+    <string name="label_accessibility_active">Serviciul de accesibilitate este activ</string>
+    <string name="label_accessibility_active_subtitle">Activează toate butoanele de declanșare: bara de stare, butoanele sub formă de balon și butoanele fizice</string>
+    <string name="label_enable_accessibility">Activează funcțiile de accesibilitate</string>
+    <string name="label_enable_accessibility_subtitle">Pentru a funcționa corespunzător, aplicația are nevoie de această permisiune.</string>
 </resources>
